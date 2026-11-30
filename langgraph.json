@@ -1,9 +1,8 @@
-
 {
-  "dependencies": ["langchain_openai", "./"],
+  "dependencies": ["."],
   "graphs": {
-    "agent": "./graph.py:graph"
+    "agentic_rag": "./src/tp_agentic_ai/agentic_rag.py:graph",
+    "sav_orchestrator": "./src/tp_agentic_ai/sav_graph.py:graph"
   },
-  "env": "./.env",
-  "python_version": "3.13"
+  "env": ".env"
 }
